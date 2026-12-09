@@ -1,0 +1,7 @@
+{
+  "plugin.gehirn-dns.name": "Gehirn",
+  "plugin.gehirn-dns.description": "ACME DNS-01 via Gehirn.",
+  "plugin.gehirn-dns.access.tokenId": "Token ID",
+  "plugin.gehirn-dns.access.tokenSecret": "Token secret",
+  "plugin.gehirn-dns.config.httpTimeout": "API request timeout in seconds"
+}

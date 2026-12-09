@@ -1,0 +1,7 @@
+{
+  "plugin.gehirn-dns.name": "Gehirn",
+  "plugin.gehirn-dns.description": "通过 Gehirn 完成 ACME DNS-01 验证。",
+  "plugin.gehirn-dns.access.tokenId": "令牌 ID",
+  "plugin.gehirn-dns.access.tokenSecret": "令牌 密钥",
+  "plugin.gehirn-dns.config.httpTimeout": "HTTP 超时"
+}

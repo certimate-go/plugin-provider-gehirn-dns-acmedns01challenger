@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "gehirn-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "tokenId",
+        "valueType": "text",
+        "labelKey": "plugin.gehirn-dns.access.tokenId",
+        "required": true
+      },
+      {
+        "name": "tokenSecret",
+        "valueType": "secret",
+        "labelKey": "plugin.gehirn-dns.access.tokenSecret",
+        "secret": true,
+        "required": true
+      }
+    ]
+  }
+}
